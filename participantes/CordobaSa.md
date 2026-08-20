@@ -2,7 +2,7 @@
 
 - **Nombre:** Santiago Cordoba
 - **Usuario de GitHub:** @CordobaSa
-- **¿Qué esperas aprender en el taller?:** Manejo completo de git.
+- **¿Qué esperas aprender en el taller?:** Manejo completo de git. Y alimentar mis conocimientos para participar y liderar proyectos.
 
 <!--
 Copia este archivo a participantes/tu-usuario-de-github.md y llénalo con tus datos.
